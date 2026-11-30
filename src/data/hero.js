@@ -1,19 +1,19 @@
 export const heroSlides = [
   {
     id: 'slide-1',
-    image: 'https://placehold.co/1920x1080/0f172a/f4a261.png?text=Professional+Car+Rental+Services',
+    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1920&auto=format&fit=crop',
     heading: 'Professional Car Rental Services',
     subheading: 'Airport Transfers, Local Trips, Outstation Tours & Luxury Rentals',
   },
   {
     id: 'slide-2',
-    image: 'https://placehold.co/1920x1080/0f172a/f4a261.png?text=Comfortable+Rides+%26+Verified+Drivers',
+    image: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1920&auto=format&fit=crop',
     heading: 'Comfortable Rides, Every Time',
     subheading: 'A verified fleet and experienced drivers across South India',
   },
   {
     id: 'slide-3',
-    image: 'https://placehold.co/1920x1080/0f172a/f4a261.png?text=Weddings+%26+Outstation+Travel',
+    image: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1920&auto=format&fit=crop',
     heading: 'From Weddings to Weekend Getaways',
     subheading: 'One trusted fleet for every occasion, since 2000',
   },

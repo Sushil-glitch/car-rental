@@ -22,7 +22,7 @@ export default function CarGalleryCard({ vehicle, onOpenLightbox }) {
       <div className="relative h-56 w-full overflow-hidden bg-slate-900">
         <img
           src={images[activeImgIndex]}
-          alt={`${vehicle.name} placeholder ${activeImgIndex + 1}`}
+          alt={`${vehicle.name} view ${activeImgIndex + 1}`}
           loading="lazy"
           className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
@@ -63,7 +63,7 @@ export default function CarGalleryCard({ vehicle, onOpenLightbox }) {
                   : 'border-white/20 opacity-70 hover:opacity-100 hover:border-white/50'
               }`}
               title={`View Photo ${idx + 1}`}
-              aria-label={`Select Image Placeholder ${idx + 1}`}
+              aria-label={`Select ${vehicle.name} photo ${idx + 1}`}
             >
               <img
                 src={img}
