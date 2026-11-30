@@ -33,7 +33,7 @@ export default function Navbar() {
             <Car size={18} className="sm:w-5 sm:h-5" />
           </span>
           <span className={`leading-tight ${solid ? 'text-darkText dark:text-white' : 'text-white'}`}>
-            <span className="block text-xs sm:text-base font-bold tracking-tight">N Ramesh</span>
+            <span className="block text-xs sm:text-base font-bold tracking-tight">MetroDrive</span>
             <span className="block text-[9px] sm:text-xs font-medium uppercase tracking-widest opacity-80">
               Car Rental Service
             </span>

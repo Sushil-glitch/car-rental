@@ -36,7 +36,7 @@ export default function Footer() {
               <Car size={20} />
             </span>
             <span className="text-white font-bold leading-tight">
-              N Ramesh
+              MetroDrive
               <span className="block text-[10px] font-medium uppercase tracking-widest text-slate-400">
                 Car Rental Service
               </span>

@@ -8,7 +8,7 @@ export default function WhatsAppButton() {
   const { businessInfo } = useData();
   const [open, setOpen] = useState(false);
   const containerRef = useRef(null);
-  const message = encodeURIComponent("Hi N Ramesh! I'd like to enquire about a car rental booking.");
+  const message = encodeURIComponent(`Hi ${businessInfo.companyName}! I'd like to enquire about a car rental booking.`);
 
   useEffect(() => {
     function handleClickOutside(event) {
@@ -37,7 +37,7 @@ export default function WhatsAppButton() {
                   <FaWhatsapp size={16} />
                 </span>
                 <div>
-                  <h4 className="text-xs font-bold text-darkText dark:text-white">Chat with N Ramesh</h4>
+                  <h4 className="text-xs font-bold text-darkText dark:text-white">Chat with MetroDrive</h4>
                   <p className="text-[10px] text-slate-500">24x7 Customer Support</p>
                 </div>
               </div>
@@ -60,7 +60,7 @@ export default function WhatsAppButton() {
               >
                 <div className="flex items-center gap-2">
                   <FaWhatsapp size={16} className="text-[#25D366] group-hover:text-white" />
-                  <span>+91 97399 60492</span>
+                  <span>{businessInfo.phone}</span>
                 </div>
                 <Send size={12} />
               </a>
@@ -73,7 +73,7 @@ export default function WhatsAppButton() {
               >
                 <div className="flex items-center gap-2">
                   <FaWhatsapp size={16} className="text-[#25D366] group-hover:text-white" />
-                  <span>+91 99806 17546</span>
+                  <span>{businessInfo.phoneSecondary}</span>
                 </div>
                 <Send size={12} />
               </a>

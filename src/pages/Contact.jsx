@@ -7,7 +7,7 @@ import { useData } from '../context/DataContext';
 
 export default function Contact() {
   const { businessInfo } = useData();
-  const waMessage = encodeURIComponent("Hi N Ramesh! I'd like to enquire about a car rental booking.");
+  const waMessage = encodeURIComponent(`Hi ${businessInfo.companyName}! I'd like to enquire about a car rental booking.`);
 
   return (
     <>
@@ -132,7 +132,7 @@ export default function Contact() {
                   >
                     <div className="flex items-center gap-2">
                       <MessageCircle size={16} />
-                      <span>+91 97399 60492</span>
+                      <span>{businessInfo.phone}</span>
                     </div>
                     <ArrowUpRight size={16} />
                   </a>
@@ -144,7 +144,7 @@ export default function Contact() {
                   >
                     <div className="flex items-center gap-2">
                       <MessageCircle size={16} />
-                      <span>+91 99806 17546</span>
+                      <span>{businessInfo.phoneSecondary}</span>
                     </div>
                     <ArrowUpRight size={16} />
                   </a>
