@@ -32,9 +32,9 @@ export default function Hero({ selectedCab }) {
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
-      {/* Mobile flat 0.80 overlay; Desktop left-to-right gradient 0.92 -> 0.45 */}
+      {/* Mobile flat 0.65 overlay; Desktop left-to-right gradient 0.82 -> 0.25 so taxi photo shines through */}
       <div
-        className="absolute inset-0 bg-[#111214]/80 lg:bg-[linear-gradient(90deg,rgba(17,18,20,0.92)_0%,rgba(17,18,20,0.45)_100%)]"
+        className="absolute inset-0 bg-[#111214]/65 lg:bg-[linear-gradient(90deg,rgba(17,18,20,0.82)_0%,rgba(17,18,20,0.25)_100%)]"
         aria-hidden="true"
       />
 
