@@ -81,7 +81,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="max-w-2xl text-3xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white"
           >
-            Professional Car Rental Services
+            Reliable Taxi &amp; Travel Services
           </motion.h1>
 
           <motion.p

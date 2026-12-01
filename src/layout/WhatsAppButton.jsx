@@ -8,7 +8,7 @@ export default function WhatsAppButton() {
   const { businessInfo } = useData();
   const [open, setOpen] = useState(false);
   const containerRef = useRef(null);
-  const message = encodeURIComponent(`Hi ${businessInfo.companyName}! I'd like to enquire about a car rental booking.`);
+  const message = encodeURIComponent(`Hi ${businessInfo.companyName}! I'd like to enquire about a taxi booking.`);
 
   useEffect(() => {
     function handleClickOutside(event) {

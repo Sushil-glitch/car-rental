@@ -1,64 +1,64 @@
 export const heroSlides = [
   {
     id: 'slide-1',
-    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1920&auto=format&fit=crop',
-    heading: 'Professional Car Rental Services',
-    subheading: 'Airport Transfers, Local Trips, Outstation Tours & Luxury Rentals',
+    image: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=1920&auto=format&fit=crop',
+    heading: 'Reliable Taxi & Travel Services',
+    subheading: 'Airport Taxis, Local City Cabs, Outstation Tours & Corporate Travel',
   },
   {
     id: 'slide-2',
-    image: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1920&auto=format&fit=crop',
-    heading: 'Comfortable Rides, Every Time',
-    subheading: 'A verified fleet and experienced drivers across South India',
+    image: 'https://images.unsplash.com/photo-1791988657296-34669b59e557?q=80&w=1920&auto=format&fit=crop',
+    heading: 'Comfortable Cab Rides, Every Time',
+    subheading: 'A verified taxi fleet and experienced chauffeurs across South India',
   },
   {
     id: 'slide-3',
-    image: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1920&auto=format&fit=crop',
-    heading: 'From Weddings to Weekend Getaways',
-    subheading: 'One trusted fleet for every occasion, since 2000',
+    image: 'https://images.unsplash.com/photo-1770297345695-f7ca76dfb04d?q=80&w=1920&auto=format&fit=crop',
+    heading: '24×7 City Cabs & Outstation Tours',
+    subheading: 'One trusted taxi and travel partner for every journey, since 2000',
   },
 ];
 
 export const services = [
   {
     id: 'srv-airport',
-    title: 'Airport Transfer',
+    title: 'Airport Taxi',
     icon: 'Plane',
-    description: 'On-time pickups & drops with flight tracking and free waiting time.',
+    description: 'On-time airport pickups & drops with flight tracking and free waiting time.',
   },
   {
     id: 'srv-local',
-    title: 'Local Rental',
+    title: 'Local City Cabs',
     icon: 'MapPin',
-    description: 'Hourly & full-day packages for city travel, meetings and shopping.',
+    description: 'Hourly & full-day taxi packages for city travel, meetings and shopping.',
   },
   {
     id: 'srv-corporate',
-    title: 'Corporate Travel',
+    title: 'Corporate Cab Service',
     icon: 'Briefcase',
-    description: 'Reliable employee and client transport with consolidated billing.',
+    description: 'Reliable employee and client cab transport with consolidated billing.',
   },
   {
     id: 'srv-wedding',
-    title: 'Wedding Cars',
+    title: 'Wedding & Event Cabs',
     icon: 'Heart',
-    description: 'Decorated cars and coordinated convoys for your big day.',
+    description: 'Decorated cars and coordinated guest convoys for your big day.',
   },
   {
     id: 'srv-outstation',
-    title: 'Outstation Trips',
+    title: 'Outstation Taxi Trips',
     icon: 'Route',
-    description: 'Multi-day round trips with experienced, route-savvy drivers.',
+    description: 'Multi-day round trips and one-way cabs with experienced, route-savvy drivers.',
   },
   {
     id: 'srv-tempo',
     title: 'Tempo Traveller',
     icon: 'Bus',
-    description: 'Spacious 12–17 seaters for group tours and pilgrimages.',
+    description: 'Spacious 12–17 seaters for group tours, family vacations and pilgrimages.',
   },
   {
     id: 'srv-luxury',
-    title: 'Luxury Cars',
+    title: 'Executive Cabs',
     icon: 'Gem',
     description: 'Premium sedans and SUVs for VIP travel and special occasions.',
   },
@@ -66,7 +66,7 @@ export const services = [
 
 export const whyChooseUs = [
   { id: 'w1', icon: 'ShieldCheck', title: 'Verified Drivers', description: 'Background-checked, experienced and courteous chauffeurs.' },
-  { id: 'w2', icon: 'Wallet', title: 'Transparent Pricing', description: 'No hidden charges — the fare you see is the fare you pay.' },
-  { id: 'w3', icon: 'Clock', title: '24×7 Availability', description: 'Round-the-clock booking and support, every day of the year.' },
-  { id: 'w4', icon: 'Car', title: 'Well-Maintained Fleet', description: 'Regularly serviced vehicles with sanitised interiors.' },
+  { id: 'w2', icon: 'Wallet', title: 'Transparent Fares', description: 'No hidden charges — the cab fare you see is the fare you pay.' },
+  { id: 'w3', icon: 'Clock', title: '24×7 Taxi Dispatch', description: 'Round-the-clock cab booking and support, every day of the year.' },
+  { id: 'w4', icon: 'Car', title: 'Well-Maintained Fleet', description: 'Regularly serviced taxis with clean, sanitised interiors.' },
 ];

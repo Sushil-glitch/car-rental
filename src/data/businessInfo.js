@@ -1,6 +1,6 @@
 const businessInfo = {
-  companyName: 'MetroDrive Car Rental Service',
-  tagline: 'Airport Transfers, Local Trips, Outstation Tours & Luxury Rentals',
+  companyName: 'MetroDrive Taxi & Travels',
+  tagline: 'Airport Taxis, Local City Cabs, Outstation Tours & Corporate Travel',
   foundedYear: 2000,
   phone: '+91 90000 00001',
   phoneDisplay: '90000 00001',

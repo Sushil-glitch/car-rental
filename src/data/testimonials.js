@@ -40,7 +40,7 @@ const testimonials = [
     name: 'Karthik Shetty',
     photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&h=300&auto=format&fit=crop&crop=faces',
     rating: 5,
-    tripType: 'Local Rental',
+    tripType: 'Local Cab',
     review:
       'Needed a car for a full day of shopping across the city. Fair pricing, no hidden charges at drop-off.',
   },

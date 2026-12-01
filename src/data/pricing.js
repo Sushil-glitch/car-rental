@@ -1,7 +1,7 @@
 const pricing = [
   {
     id: 'price-airport',
-    title: 'Airport Transfer',
+    title: 'Airport Taxi',
     image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop',
     priceLabel: '₹11 – ₹25 / km',
     description: 'On-time pickups and drops for every terminal, with free waiting time.',
@@ -10,16 +10,16 @@ const pricing = [
   },
   {
     id: 'price-local',
-    title: 'Local Rental',
+    title: 'Local Cab Package',
     image: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1200&auto=format&fit=crop',
     priceLabel: '₹11 – ₹25 / km',
-    description: 'Hourly and full-day city packages for meetings, shopping, or sightseeing.',
-    features: ['8 hrs / 80 km package', 'Verified drivers', 'Multiple vehicle types', 'Extra km/hr billed as used'],
+    description: 'Hourly and full-day city taxi packages for meetings, shopping, or sightseeing.',
+    features: ['8 hrs / 80 km package', 'Verified drivers', 'Multiple cab types', 'Extra km/hr billed as used'],
     popular: true,
   },
   {
     id: 'price-wedding',
-    title: 'Wedding / Event',
+    title: 'Wedding / Event Cabs',
     image: 'https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop',
     priceLabel: '₹1,800 – ₹5,000 / day',
     description: 'Decorated cars and dependable convoys for weddings and events.',

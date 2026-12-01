@@ -7,7 +7,7 @@ import { useData } from '../context/DataContext';
 
 export default function Contact() {
   const { businessInfo } = useData();
-  const waMessage = encodeURIComponent(`Hi ${businessInfo.companyName}! I'd like to enquire about a car rental booking.`);
+  const waMessage = encodeURIComponent(`Hi ${businessInfo.companyName}! I'd like to enquire about a taxi booking.`);
 
   return (
     <>

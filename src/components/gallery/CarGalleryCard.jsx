@@ -123,12 +123,12 @@ export default function CarGalleryCard({ vehicle, onOpenLightbox }) {
           </div>
         </div>
 
-        {/* Rental Rate Display Box */}
+        {/* Day Package Rate Display Box */}
         <div className="mt-auto pt-3 border-t border-borderClr dark:border-slate-700">
           <div className="flex items-center justify-between mb-3">
             <div>
               <span className="text-[10px] sm:text-[11px] text-gray uppercase tracking-wider font-semibold block">
-                Rental Price
+                Day Package
               </span>
               <span className="text-lg sm:text-xl font-extrabold text-primary dark:text-primary-light">
                 {vehicle.rentalPrice || `₹${vehicle.baseFare} / day`}
@@ -161,7 +161,7 @@ export default function CarGalleryCard({ vehicle, onOpenLightbox }) {
               className="btn-primary w-full text-center !py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5 shadow-sm"
             >
               <Calendar size={14} />
-              Book This Car
+              Book This Cab
             </Link>
           </div>
         </div>

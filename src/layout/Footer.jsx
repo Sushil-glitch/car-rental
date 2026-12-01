@@ -5,16 +5,16 @@ import { useData } from '../context/DataContext';
 
 const quickLinks = [
   { to: '/about', label: 'About Us' },
-  { to: '/gallery', label: 'Car Showcase & Gallery' },
+  { to: '/gallery', label: 'Fleet & Gallery' },
   { to: '/pricing', label: 'Pricing' },
   { to: '/faq', label: 'FAQs' },
 ];
 
 const serviceLinks = [
-  { to: '/pricing', label: 'Airport Transfer' },
-  { to: '/pricing', label: 'Local Rental' },
-  { to: '/gallery', label: 'Corporate Services' },
-  { to: '/gallery', label: 'Daily/Monthly Rentals' },
+  { to: '/pricing', label: 'Airport Taxi' },
+  { to: '/pricing', label: 'Local City Cabs' },
+  { to: '/gallery', label: 'Corporate Cab Packages' },
+  { to: '/gallery', label: 'Outstation Travel' },
 ];
 
 const socialIcons = [
@@ -38,7 +38,7 @@ export default function Footer() {
             <span className="text-white font-bold leading-tight">
               MetroDrive
               <span className="block text-[10px] font-medium uppercase tracking-widest text-slate-400">
-                Car Rental Service
+                Taxi &amp; Travels
               </span>
             </span>
           </div>

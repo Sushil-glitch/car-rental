@@ -60,28 +60,28 @@ export default function Gallery() {
   return (
     <>
       <PageHero
-        title="Vehicle Showcase & Gallery"
-        subtitle="Explore our verified cars, 4-photo previews, specs & corporate rental options"
-        crumbs={['Gallery']}
+        title="Taxi Fleet & Travel Gallery"
+        subtitle="Explore our verified cabs, 4-photo previews, specs & corporate taxi packages"
+        crumbs={['Fleet & Gallery']}
       />
 
       <section className="section-py bg-bgLight/50 dark:bg-slate-900/50">
         <div className="container-app">
 
-          {/* CTA Banner: Corporate Services & Daily/Monthly/Weekly Rentals */}
+          {/* CTA Banner: Corporate Services & Daily/Monthly/Weekly Taxi Plans */}
           <CorporateCTABanner />
 
           {/* Section Header */}
           <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary mb-3">
               <Car size={14} />
-              Our Vehicle Cards
+              Our Taxi Fleet
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-darkText dark:text-white">
-              Explore Available Vehicles & Rates
+              Explore Available Taxis & Fares
             </h2>
             <p className="text-sm text-gray dark:text-slate-300 mt-2">
-              Select any car to preview 4 high-resolution angle photos, specs (Model, Fuel, Transmission), and flexible rental options.
+              Select any cab to preview 4 high-resolution photos, specs (Model, Fuel, Transmission), and flexible travel packages.
             </p>
           </div>
 

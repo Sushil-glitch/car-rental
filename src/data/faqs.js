@@ -2,7 +2,7 @@ const faqs = [
   {
     id: 'faq-001',
     category: 'Booking',
-    question: 'How do I book a cab with MetroDrive Car Rental Service?',
+    question: 'How do I book a taxi with MetroDrive Taxi & Travels?',
     answer:
       'You can book instantly using the Quick Booking form on our homepage, call our 24x7 helpline, or message us on WhatsApp. You will receive a confirmation with driver and vehicle details before your trip.',
   },
@@ -51,7 +51,7 @@ const faqs = [
   {
     id: 'faq-008',
     category: 'Service',
-    question: 'Do you offer corporate or monthly rental contracts?',
+    question: 'Do you offer corporate or monthly cab packages?',
     answer:
       'Yes, we offer customised monthly and long-term corporate contracts with dedicated vehicles, consolidated billing, and priority support.',
   },

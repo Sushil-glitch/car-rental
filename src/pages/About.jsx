@@ -21,7 +21,7 @@ export default function About() {
   return (
     <>
       <PageHero
-        title="About MetroDrive Car Rental"
+        title="About MetroDrive Taxi & Travels"
         subtitle={`Serving travellers across South India since ${businessInfo.foundedYear}`}
         crumbs={['About']}
       />
@@ -37,10 +37,10 @@ export default function About() {
               </div>
               <div className="space-y-4 text-slate-600 dark:text-slate-300 text-base leading-relaxed">
                 <p>
-                  {businessInfo.companyName} was founded in {businessInfo.foundedYear} with a simple mission: to provide comfortable, safe, and dependable travel for every customer. Starting with a single vehicle and an unyielding commitment to punctuality, we built our reputation ride by ride.
+                  {businessInfo.companyName} was founded in {businessInfo.foundedYear} with a simple mission: to provide comfortable, safe, and dependable taxi travel for every customer. Starting with a single cab and an unyielding commitment to punctuality, we built our reputation ride by ride.
                 </p>
                 <p>
-                  Over the past two decades, what began as a humble car service has grown into a trusted travel company serving thousands of happy passengers across Bengaluru and South India. Despite our growth, our core values remain unchanged — professional drivers, transparent fares with zero hidden fees, and round-the-clock customer support.
+                  Over the past two decades, what began as a humble taxi service has grown into a trusted travel company serving thousands of happy passengers across Bengaluru and South India. Despite our growth, our core values remain unchanged — professional chauffeurs, transparent fares with zero hidden fees, and round-the-clock customer support.
                 </p>
                 <p>
                   Whether it is an early morning airport pickup, a family vacation to the hills, or a corporate conference convoy, we treat every journey with the highest level of care and personal dedication.

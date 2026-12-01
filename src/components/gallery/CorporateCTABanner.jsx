@@ -19,29 +19,29 @@ export default function CorporateCTABanner() {
           </div>
 
           <h2 className="text-xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">
-            Need Corporate Car Services or Long-Term Rentals?
+            Need Corporate Taxi Services or Regular Travel Plans?
           </h2>
 
           <p className="text-xs sm:text-base text-slate-300 leading-relaxed">
-            We offer tailored <strong className="text-white">Daily, Weekly, and Monthly</strong> car rentals for businesses, employee transfers, executive movement, and family travel with dedicated chauffeur options.
+            We offer tailored <strong className="text-white">Daily, Weekly, and Monthly</strong> cab packages for businesses, employee commutes, executive travel, and family outstation trips with dedicated chauffeurs.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 pt-2">
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
               <Building2 size={16} className="text-secondary shrink-0" />
-              <span>Corporate Travel & VIP Chauffeurs</span>
+              <span>Corporate Travel &amp; VIP Chauffeurs</span>
             </div>
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
               <Calendar size={16} className="text-secondary shrink-0" />
-              <span>Flexible Daily, Weekly & Monthly Plans</span>
+              <span>Flexible Daily, Weekly &amp; Monthly Plans</span>
             </div>
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
               <ShieldCheck size={16} className="text-secondary shrink-0" />
-              <span>Sanitized & Verified Vehicles</span>
+              <span>Sanitized &amp; Verified Taxis</span>
             </div>
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
               <Phone size={16} className="text-secondary shrink-0" />
-              <span>24/7 Priority Corporate Desk Support</span>
+              <span>24/7 Priority Corporate Dispatch</span>
             </div>
           </div>
         </div>
@@ -51,7 +51,7 @@ export default function CorporateCTABanner() {
             to="/contact"
             className="btn-accent text-center !py-3 !px-5 sm:!px-6 text-xs sm:text-sm font-semibold shadow-lg hover:shadow-secondary/25 transition-all flex items-center justify-center gap-2"
           >
-            <span>Book Corporate & Monthly Rental</span>
+            <span>Book Corporate Cab Package</span>
             <ArrowRight size={16} />
           </Link>
           <a

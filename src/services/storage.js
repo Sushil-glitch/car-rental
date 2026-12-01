@@ -1,7 +1,7 @@
 // Thin wrapper around localStorage so it can later be swapped for real API calls
 // without touching any component. Every read/write for app data goes through here.
 
-const NAMESPACE = 'mdcr'; // MetroDrive Car Rental
+const NAMESPACE = 'mdcr'; // MetroDrive Taxi & Travels
 
 export function storageKey(key) {
   return `${NAMESPACE}:${key}`;

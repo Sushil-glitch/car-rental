@@ -8,7 +8,7 @@ import { useData } from '../context/DataContext';
 const links = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
-  { to: '/gallery', label: 'Car Showcase & Gallery' },
+  { to: '/gallery', label: 'Fleet & Gallery' },
   { to: '/pricing', label: 'Pricing' },
   { to: '/testimonials', label: 'Testimonials' },
   { to: '/faq', label: 'FAQ' },
@@ -35,7 +35,7 @@ export default function Navbar() {
           <span className={`leading-tight ${solid ? 'text-darkText dark:text-white' : 'text-white'}`}>
             <span className="block text-xs sm:text-base font-bold tracking-tight">MetroDrive</span>
             <span className="block text-[9px] sm:text-xs font-medium uppercase tracking-widest opacity-80">
-              Car Rental Service
+              Taxi &amp; Travels
             </span>
           </span>
         </Link>

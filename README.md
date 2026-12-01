@@ -1,6 +1,6 @@
-# MetroDrive Car Rental Service — Frontend
+# MetroDrive Taxi & Travels — Frontend
 
-A production-quality, frontend-only React + Vite website for a car rental & travel agency. All content is served from static seed data — there is no backend and no admin dashboard.
+A production-quality, frontend-only React + Vite website for a taxi and travel agency. All content is served from static seed data — there is no backend and no admin dashboard.
 
 ## Tech stack
 React 19 · Vite · React Router DOM · Framer Motion · React Icons · Lucide React · SwiperJS · React Hook Form · React Hot Toast · Tailwind CSS
