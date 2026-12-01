@@ -19,7 +19,7 @@ export default function Hero({ selectedCab }) {
   return (
     <section
       id="top"
-      className="relative bg-[#111214] lg:min-h-[90vh] flex items-center pt-24 pb-16 sm:pt-28 sm:pb-20 lg:py-28"
+      className="relative bg-[#111214] lg:min-h-[88vh] flex items-center pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-24 lg:pb-10"
     >
       {/* Background Taxi Photo */}
       <img
@@ -41,15 +41,15 @@ export default function Hero({ selectedCab }) {
       <div className="container-app relative z-10 w-full">
         <motion.div
           {...fadeProps}
-          className="grid grid-cols-1 lg:grid-cols-[55fr_45fr] gap-8 lg:gap-10 items-center"
+          className="grid grid-cols-1 lg:grid-cols-[55fr_45fr] gap-6 lg:gap-10 items-center"
         >
           {/* 1. Headline & Subline (Top on mobile, Left-top on desktop) */}
           <div className="lg:col-start-1 lg:self-end">
-            <p className="font-['Poppins',sans-serif] text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-[#FFC400] mb-3">
+            <p className="font-['Poppins',sans-serif] text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-[#FFC400] mb-2.5">
               SINCE 2000 · BENGALURU
             </p>
 
-            <h1 className="font-['Poppins',sans-serif] font-bold text-[36px] sm:text-5xl lg:text-[64px] leading-[1.1] tracking-tight text-white">
+            <h1 className="font-['Poppins',sans-serif] font-bold text-[36px] sm:text-5xl lg:text-[54px] xl:text-[64px] leading-[1.1] tracking-tight text-white">
               Your Bengaluru taxi, <span className="text-[#FFC400]">on time.</span>
             </h1>
 

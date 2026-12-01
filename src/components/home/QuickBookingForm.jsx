@@ -114,16 +114,16 @@ export default function QuickBookingForm({ selectedCab }) {
       {/* Thin black and yellow checker strip along the top */}
       <div className="checker-strip" aria-hidden="true" />
 
-      <form onSubmit={handleSubmit(onSubmit)} noValidate className="p-6 space-y-4">
+      <form onSubmit={handleSubmit(onSubmit)} noValidate className="p-4 sm:p-5 space-y-2.5">
         <div className="flex items-center justify-between gap-2">
-          <h2 className="font-['Poppins',sans-serif] text-xl font-bold text-[#111214]">
+          <h2 className="font-['Poppins',sans-serif] text-lg font-bold text-[#111214]">
             Book your cab
           </h2>
         </div>
 
         {/* Tabs: Airport | Local | Outstation */}
         <div
-          className="grid grid-cols-3 gap-1.5 rounded-xl bg-[#F3F1EA] p-1"
+          className="grid grid-cols-3 gap-1 rounded-xl bg-[#F3F1EA] p-1"
           role="tablist"
           aria-label="Trip type"
         >
@@ -136,7 +136,7 @@ export default function QuickBookingForm({ selectedCab }) {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveTab(tab)}
-                className={`min-h-[44px] rounded-lg px-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-[#FFC400] ${
+                className={`min-h-[40px] rounded-lg px-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-[#FFC400] ${
                   isActive
                     ? 'bg-[#FFC400] text-[#111214] shadow-sm'
                     : 'text-[#5F6368] hover:text-[#111214]'
@@ -148,11 +148,11 @@ export default function QuickBookingForm({ selectedCab }) {
           })}
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           {/* AIRPORT TAB FIELDS */}
           {activeTab === 'Airport' && (
             <>
-              <div className="sm:col-span-2">
+              <div>
                 <label htmlFor="hero-direction" className="block text-xs font-semibold text-[#111214] mb-1">
                   Direction
                 </label>
@@ -173,7 +173,7 @@ export default function QuickBookingForm({ selectedCab }) {
                 )}
               </div>
 
-              <div className="sm:col-span-2">
+              <div>
                 <label htmlFor="hero-address" className="block text-xs font-semibold text-[#111214] mb-1">
                   Address
                 </label>
@@ -403,7 +403,7 @@ export default function QuickBookingForm({ selectedCab }) {
           </div>
 
           {/* ALL TABS: Cab Type */}
-          <div className="sm:col-span-2">
+          <div>
             <label htmlFor="hero-cab" className="block text-xs font-semibold text-[#111214] mb-1">
               Cab type
             </label>
@@ -452,7 +452,7 @@ export default function QuickBookingForm({ selectedCab }) {
           </div>
 
           {/* ALL TABS: Mobile number */}
-          <div>
+          <div className="sm:col-span-2">
             <label htmlFor="hero-mobile" className="block text-xs font-semibold text-[#111214] mb-1">
               Mobile number
             </label>
