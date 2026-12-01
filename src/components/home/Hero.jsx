@@ -32,9 +32,9 @@ export default function Hero({ selectedCab }) {
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
-      {/* Mobile flat 0.65 overlay; Desktop left-to-right gradient 0.82 -> 0.25 so taxi photo shines through */}
+      {/* Mobile flat 0.50 overlay; Desktop left-to-right gradient 0.68 -> 0.12 so taxi photo pops */}
       <div
-        className="absolute inset-0 bg-[#111214]/65 lg:bg-[linear-gradient(90deg,rgba(17,18,20,0.82)_0%,rgba(17,18,20,0.25)_100%)]"
+        className="absolute inset-0 bg-[#111214]/50 lg:bg-[linear-gradient(90deg,rgba(17,18,20,0.68)_0%,rgba(17,18,20,0.12)_100%)]"
         aria-hidden="true"
       />
 
@@ -59,7 +59,7 @@ export default function Hero({ selectedCab }) {
           </div>
 
           {/* 2. Booking Card (Middle on mobile, Right column spanning both rows on desktop) */}
-          <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:pr-4 xl:pr-0">
+          <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:pr-10">
             <QuickBookingForm selectedCab={selectedCab} />
           </div>
 
