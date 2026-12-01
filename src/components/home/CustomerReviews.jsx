@@ -7,10 +7,11 @@ export default function CustomerReviews() {
 
   return (
     <Section
-      className="bg-white dark:bg-slate-800/40"
-      eyebrow="Testimonials"
-      title="What our customers say"
-      subtitle="Real reviews from riders across airport, local and outstation trips."
+      id="reviews"
+      className="bg-white dark:bg-[#16181C] scroll-mt-20"
+      eyebrow="Reviews"
+      title="What our passengers say"
+      subtitle="Feedback from airport, local and outstation cab trips."
       containerClassName="!max-w-full lg:!max-w-7xl"
     >
       <TestimonialsCarousel reviews={testimonials.items} />

@@ -1,19 +1,8 @@
-import { lazy, Suspense } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 
 import MainLayout from './layout/MainLayout';
-import PageLoader from './components/common/PageLoader';
-
-// Public pages — lazy loaded for performance
-const Home = lazy(() => import('./pages/Home'));
-const About = lazy(() => import('./pages/About'));
-const Pricing = lazy(() => import('./pages/Pricing'));
-const Gallery = lazy(() => import('./pages/Gallery'));
-const Testimonials = lazy(() => import('./pages/Testimonials'));
-const FAQ = lazy(() => import('./pages/FAQ'));
-const Contact = lazy(() => import('./pages/Contact'));
-const NotFound = lazy(() => import('./pages/NotFound'));
+import Home from './pages/Home';
 
 export default function App() {
   return (
@@ -21,30 +10,28 @@ export default function App() {
       <Toaster
         position="top-right"
         toastOptions={{
-          duration: 3200,
+          duration: 3500,
           style: {
             borderRadius: '12px',
-            fontFamily: 'Poppins, sans-serif',
+            fontFamily: 'Inter, sans-serif',
             fontSize: '14px',
+            background: '#111214',
+            color: '#FAF8F2',
           },
-          success: { iconTheme: { primary: '#2ECC71', secondary: '#fff' } },
-          error: { iconTheme: { primary: '#E63946', secondary: '#fff' } },
         }}
       />
-      <Suspense fallback={<PageLoader />}>
-        <Routes>
-          <Route element={<MainLayout />}>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/pricing" element={<Pricing />} />
-            <Route path="/gallery" element={<Gallery />} />
-            <Route path="/testimonials" element={<Testimonials />} />
-            <Route path="/faq" element={<FAQ />} />
-            <Route path="/contact" element={<Contact />} />
-            <Route path="*" element={<NotFound />} />
-          </Route>
-        </Routes>
-      </Suspense>
+      <Routes>
+        <Route element={<MainLayout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<Navigate to="/#about" replace />} />
+          <Route path="/gallery" element={<Navigate to="/#fleet" replace />} />
+          <Route path="/pricing" element={<Navigate to="/#fares" replace />} />
+          <Route path="/testimonials" element={<Navigate to="/#reviews" replace />} />
+          <Route path="/faq" element={<Navigate to="/#faq" replace />} />
+          <Route path="/contact" element={<Navigate to="/#contact" replace />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
     </>
   );
 }

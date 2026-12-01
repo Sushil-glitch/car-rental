@@ -1,10 +1,10 @@
 const variants = {
-  primary: 'bg-primary/10 text-primary',
-  secondary: 'bg-secondary/10 text-secondary',
-  accent: 'bg-accent/10 text-accent',
-  success: 'bg-success/10 text-success',
-  danger: 'bg-danger/10 text-danger',
-  neutral: 'bg-gray/10 text-gray',
+  primary: 'bg-primary text-darkText',
+  secondary: 'bg-secondary text-[#FAF8F2] dark:bg-slate-800 dark:text-slate-100',
+  accent: 'bg-primary/20 text-darkText dark:text-primary',
+  success: 'bg-emerald-50 text-success dark:bg-emerald-950/40',
+  danger: 'bg-red-50 text-danger dark:bg-red-950/40',
+  neutral: 'bg-bgLight text-darkText dark:bg-slate-800 dark:text-slate-200 border border-borderClr dark:border-slate-700',
 };
 
 export default function Badge({ children, variant = 'primary', className = '' }) {

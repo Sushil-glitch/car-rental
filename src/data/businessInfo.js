@@ -1,22 +1,23 @@
 const businessInfo = {
-  companyName: 'MetroDrive Taxi & Travels',
-  tagline: 'Airport Taxis, Local City Cabs, Outstation Tours & Corporate Travel',
+  companyName: 'MetroDrive Taxi',
+  tagline: 'Airport drops, city rides and outstation trips with verified drivers.',
+  city: 'Bengaluru',
   foundedYear: 2000,
   phone: '+91 90000 00001',
-  phoneDisplay: '90000 00001',
+  phoneDisplay: '+91 90000 00001',
   phoneSecondary: '+91 90000 00002',
-  phoneSecondaryDisplay: '90000 00002',
+  phoneSecondaryDisplay: '+91 90000 00002',
   whatsapp: '919000000001',
   whatsappSecondary: '919000000002',
   email: 'bookings@metrodrive.example',
-  address: '24, Anna Salai, Near Central Bus Stand, Bengaluru, Karnataka 560001',
+  address: '24, Anna Salai, Near Central Bus Stand, Bengaluru 560001',
   mapEmbedUrl:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.0!2d77.5946!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1',
-  mapLink: 'https://maps.google.com',
+  mapLink: 'https://maps.google.com/?q=Bengaluru+560001',
   openingHours: [
-    { day: 'Monday – Saturday', hours: '6:00 AM – 11:00 PM' },
-    { day: 'Sunday', hours: '7:00 AM – 10:00 PM' },
-    { day: 'Airport Pickups', hours: '24 x 7' },
+    { day: 'Mon–Sat', hours: '6 AM – 11 PM' },
+    { day: 'Sun', hours: '7 AM – 10 PM' },
+    { day: 'Airport pickups', hours: '24×7' },
   ],
   social: {
     facebook: 'https://facebook.com',
@@ -25,10 +26,10 @@ const businessInfo = {
     youtube: 'https://youtube.com',
   },
   stats: [
-    { id: 'since', label: 'Since', value: 2000, suffix: '' },
-    { id: 'trips', label: 'Trips Completed', value: 5000, suffix: '+' },
-    { id: 'customers', label: 'Happy Customers', value: 1000, suffix: '+' },
-    { id: 'support', label: 'Customer Support', value: 24, suffix: 'x7' },
+    { id: 'since', label: 'Since', value: '2000' },
+    { id: 'trips', label: 'Trips Completed', value: '5,000+' },
+    { id: 'passengers', label: 'Passengers Served', value: '50,000+' },
+    { id: 'airport', label: 'Airport Pickups', value: '24×7' },
   ],
 };
 

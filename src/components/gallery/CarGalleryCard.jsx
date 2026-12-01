@@ -1,169 +1,115 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Fuel, Gauge, Users, Car, CheckCircle2, Eye, Calendar, Tag } from 'lucide-react';
-import Badge from '../common/Badge';
+import { Fuel, Gauge, Users, CheckCircle2, Calendar } from 'lucide-react';
 
-export default function CarGalleryCard({ vehicle, onOpenLightbox }) {
-  // Ensure array of 4 images
-  const images = vehicle.images && vehicle.images.length === 4
-    ? vehicle.images
-    : [
-        vehicle.image,
-        vehicle.image,
-        vehicle.image,
-        vehicle.image,
-      ];
-
-  const [activeImgIndex, setActiveImgIndex] = useState(0);
-
+function CabIllustration({ filterCategory }) {
+  if (filterCategory === 'Van') {
+    return (
+      <svg viewBox="0 0 240 100" className="w-44 h-20 text-darkText dark:text-slate-100" aria-hidden="true">
+        <rect x="26" y="24" width="182" height="48" rx="10" fill="currentColor" opacity="0.14" stroke="currentColor" strokeWidth="3" />
+        <path d="M40 24h142l22 20v28H26V34a10 10 0 0 1 14-10z" fill="none" stroke="currentColor" strokeWidth="3" />
+        <rect x="44" y="34" width="32" height="16" rx="3" fill="#FFC400" opacity="0.8" />
+        <rect x="84" y="34" width="32" height="16" rx="3" fill="#FFC400" opacity="0.8" />
+        <rect x="124" y="34" width="32" height="16" rx="3" fill="#FFC400" opacity="0.8" />
+        <circle cx="68" cy="74" r="11" fill="#111214" stroke="#FFC400" strokeWidth="3" />
+        <circle cx="176" cy="74" r="11" fill="#111214" stroke="#FFC400" strokeWidth="3" />
+      </svg>
+    );
+  }
+  if (filterCategory === 'SUV/MPV') {
+    return (
+      <svg viewBox="0 0 240 100" className="w-44 h-20 text-darkText dark:text-slate-100" aria-hidden="true">
+        <path d="M24 54l12-26h118l28 18 28 8v20H24V54z" fill="currentColor" opacity="0.14" stroke="currentColor" strokeWidth="3" />
+        <rect x="94" y="16" width="26" height="9" rx="3" fill="#FFC400" />
+        <path d="M52 34h42v16H44l8-16zm52 0h42l14 16h-56V34z" fill="#FFC400" opacity="0.85" />
+        <circle cx="66" cy="74" r="11" fill="#111214" stroke="#FFC400" strokeWidth="3" />
+        <circle cx="174" cy="74" r="11" fill="#111214" stroke="#FFC400" strokeWidth="3" />
+      </svg>
+    );
+  }
   return (
-    <div className="card card-hover overflow-hidden flex flex-col h-full bg-white dark:bg-slate-800 border border-borderClr dark:border-slate-700/80 shadow-card rounded-2xl group transition-all duration-300">
-      {/* Main Image Header */}
-      <div className="relative h-56 w-full overflow-hidden bg-slate-900">
-        <img
-          src={images[activeImgIndex]}
-          alt={`${vehicle.name} view ${activeImgIndex + 1}`}
-          loading="lazy"
-          className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
-        />
+    <svg viewBox="0 0 240 100" className="w-44 h-20 text-darkText dark:text-slate-100" aria-hidden="true">
+      <path d="M22 58l20-8 26-20h82l32 20 34 8v16H22V58z" fill="currentColor" opacity="0.14" stroke="currentColor" strokeWidth="3" />
+      <rect x="96" y="20" width="26" height="8" rx="3" fill="#FFC400" />
+      <path d="M72 34h36v16H58l14-16zm44 0h32l18 16h-50V34z" fill="#FFC400" opacity="0.85" />
+      <circle cx="68" cy="74" r="11" fill="#111214" stroke="#FFC400" strokeWidth="3" />
+      <circle cx="174" cy="74" r="11" fill="#111214" stroke="#FFC400" strokeWidth="3" />
+    </svg>
+  );
+}
 
-        {/* Overlay category badge */}
-        <div className="absolute top-3 left-3 flex gap-2">
-          <Badge variant="primary" className="shadow-md">
-            {vehicle.category}
-          </Badge>
-          <span className="inline-flex items-center gap-1 rounded-full bg-slate-900/80 backdrop-blur-md px-2.5 py-1 text-[11px] font-semibold text-white">
-            <Car size={12} /> {vehicle.model}
-          </span>
-        </div>
-
-        {/* Zoom / Lightbox Trigger Button */}
-        {onOpenLightbox && (
-          <button
-            type="button"
-            onClick={() => onOpenLightbox(images, activeImgIndex, vehicle.name)}
-            className="absolute top-3 right-3 h-8 w-8 rounded-full bg-slate-900/70 hover:bg-primary text-white flex items-center justify-center transition-colors shadow-md backdrop-blur-md"
-            title="View Fullscreen Photo"
-            aria-label="View Fullscreen Photo"
-          >
-            <Eye size={15} />
-          </button>
-        )}
-
-        {/* 4 Image Thumbnails Grid inside Card */}
-        <div className="absolute bottom-2 inset-x-2 bg-slate-950/75 backdrop-blur-md p-1.5 rounded-xl grid grid-cols-4 gap-1.5 border border-white/10">
-          {images.map((img, idx) => (
-            <button
-              key={idx}
-              type="button"
-              onClick={() => setActiveImgIndex(idx)}
-              className={`relative h-10 rounded-lg overflow-hidden border-2 transition-all ${
-                activeImgIndex === idx
-                  ? 'border-primary ring-2 ring-primary/40 scale-105 z-10'
-                  : 'border-white/20 opacity-70 hover:opacity-100 hover:border-white/50'
-              }`}
-              title={`View Photo ${idx + 1}`}
-              aria-label={`Select ${vehicle.name} photo ${idx + 1}`}
-            >
-              <img
-                src={img}
-                alt={`${vehicle.name} thumbnail ${idx + 1}`}
-                className="h-full w-full object-cover"
-              />
-              <span className="absolute bottom-0 inset-x-0 bg-black/70 text-[8px] sm:text-[9px] text-white text-center font-medium py-[1px]">
-                Photo {idx + 1}
-              </span>
-            </button>
-          ))}
-        </div>
+export default function CarGalleryCard({ vehicle, onBookCab }) {
+  return (
+    <div className="card card-hover overflow-hidden flex flex-col h-full">
+      {/* Generic Cab Illustration Header */}
+      <div className="relative h-44 w-full bg-bgLight dark:bg-[#111214] border-b border-borderClr dark:border-slate-800 flex flex-col items-center justify-center p-4">
+        <span className="absolute top-3 left-3 rounded-full bg-primary px-3 py-1 text-[11px] font-bold text-darkText">
+          {vehicle.type}
+        </span>
+        <span className="absolute top-3 right-3 rounded-full bg-secondary/90 px-2.5 py-1 text-[11px] font-medium text-[#FAF8F2]">
+          Photo coming soon
+        </span>
+        <CabIllustration filterCategory={vehicle.filterCategory} />
+        <p className="mt-1 text-[11px] font-medium text-gray dark:text-slate-400">
+          Generic {vehicle.type} illustration · Photo coming soon
+        </p>
       </div>
 
-      {/* Card Content Body */}
-      <div className="p-4 sm:p-5 flex flex-col flex-1">
-        {/* Title and Model */}
+      {/* Card Body */}
+      <div className="p-5 flex flex-col flex-1">
         <div className="flex items-start justify-between gap-2 mb-2">
-          <div>
-            <h3 className="font-bold text-darkText dark:text-white text-lg sm:text-xl leading-snug">
-              {vehicle.name}
-            </h3>
-            <p className="text-xs text-primary font-medium flex items-center gap-1 mt-0.5">
-              <Tag size={12} /> Model: {vehicle.model || 'Latest Fleet Model'}
-            </p>
-          </div>
-          <span className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 px-2.5 py-1 rounded-full border border-emerald-200 dark:border-emerald-800 shrink-0">
-            Verified
+          <h3 className="font-heading font-bold text-lg text-darkText dark:text-white">
+            {vehicle.name}
+          </h3>
+          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-success bg-emerald-50 dark:bg-emerald-950/40 px-2.5 py-1 rounded-full shrink-0">
+            <CheckCircle2 size={12} /> Driver included
           </span>
         </div>
 
-        {/* Short Description */}
-        <p className="text-xs text-gray dark:text-slate-300 leading-relaxed mb-4">
-          {vehicle.description}
-        </p>
+        <p className="text-xs sm:text-sm body-muted mb-4">{vehicle.description}</p>
 
-        {/* Vehicle Specs Grid: Name, Model, Fuel, Transmission, Seats */}
-        <div className="grid grid-cols-2 gap-2 text-xs text-darkText dark:text-slate-200 mb-4 bg-bgLight dark:bg-slate-900/60 p-2.5 sm:p-3 rounded-xl border border-borderClr/60 dark:border-slate-700/50">
-          <div className="flex items-center gap-1.5 sm:gap-2">
-            <Fuel size={14} className="text-primary shrink-0" />
-            <span className="truncate"><strong className="font-medium text-gray">Fuel:</strong> {vehicle.fuel}</span>
+        <div className="grid grid-cols-3 gap-2 text-xs text-darkText dark:text-slate-200 mb-5 bg-bgLight dark:bg-[#111214] p-3 rounded-xl border border-borderClr/60 dark:border-slate-800">
+          <div className="flex items-center gap-1.5">
+            <Users size={14} className="text-gray shrink-0" />
+            <span>{vehicle.seats} seats</span>
           </div>
-
-          <div className="flex items-center gap-1.5 sm:gap-2">
-            <Gauge size={14} className="text-primary shrink-0" />
-            <span className="truncate"><strong className="font-medium text-gray">Trans:</strong> {vehicle.transmission}</span>
+          <div className="flex items-center gap-1.5">
+            <Fuel size={14} className="text-gray shrink-0" />
+            <span className="truncate">{vehicle.fuel}</span>
           </div>
-
-          <div className="flex items-center gap-1.5 sm:gap-2">
-            <Users size={14} className="text-primary shrink-0" />
-            <span className="truncate"><strong className="font-medium text-gray">Seats:</strong> {vehicle.seats}</span>
-          </div>
-
-          <div className="flex items-center gap-1.5 sm:gap-2">
-            <CheckCircle2 size={14} className="text-primary shrink-0" />
-            <span className="truncate"><strong className="font-medium text-gray">Driver:</strong> Yes</span>
+          <div className="flex items-center gap-1.5">
+            <Gauge size={14} className="text-gray shrink-0" />
+            <span className="truncate">{vehicle.transmission}</span>
           </div>
         </div>
 
-        {/* Day Package Rate Display Box */}
-        <div className="mt-auto pt-3 border-t border-borderClr dark:border-slate-700">
-          <div className="flex items-center justify-between mb-3">
+        <div className="mt-auto pt-3 border-t border-borderClr dark:border-slate-800">
+          <div className="flex items-center justify-between mb-4">
             <div>
-              <span className="text-[10px] sm:text-[11px] text-gray uppercase tracking-wider font-semibold block">
-                Day Package
+              <span className="text-[11px] text-gray uppercase tracking-wider font-semibold block">
+                Outstation
               </span>
-              <span className="text-lg sm:text-xl font-extrabold text-primary dark:text-primary-light">
-                {vehicle.rentalPrice || `₹${vehicle.baseFare} / day`}
+              <span className="font-heading text-xl font-bold text-darkText dark:text-white">
+                ₹{vehicle.pricePerKm}
+                <span className="text-xs font-normal text-gray"> / km</span>
               </span>
             </div>
-
             <div className="text-right">
-              <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold block">
-                Outstation Rate
+              <span className="text-[11px] text-gray uppercase tracking-wider font-semibold block">
+                Per day
               </span>
-              <span className="text-xs font-bold text-darkText dark:text-slate-200">
-                ₹{vehicle.pricePerKm}/km
+              <span className="font-heading text-base font-bold text-darkText dark:text-white">
+                ₹{vehicle.perDay.toLocaleString('en-IN')}
               </span>
             </div>
           </div>
 
-          {/* Rates breakdown tabs / pill */}
-          {vehicle.rates && (
-            <div className="grid grid-cols-3 gap-1 text-[10px] sm:text-[11px] text-center text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-700/50 px-2 py-1.5 rounded-lg mb-4">
-              <span><strong>Day:</strong> {vehicle.rates.daily}</span>
-              <span><strong>Wk:</strong> {vehicle.rates.weekly}</span>
-              <span><strong>Mo:</strong> {vehicle.rates.monthly}</span>
-            </div>
-          )}
-
-          {/* Action buttons */}
-          <div className="flex gap-2">
-            <Link
-              to="/contact"
-              className="btn-primary w-full text-center !py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5 shadow-sm"
-            >
-              <Calendar size={14} />
-              Book This Cab
-            </Link>
-          </div>
+          <button
+            type="button"
+            onClick={() => onBookCab(vehicle.name)}
+            className="btn-primary w-full !py-2.5 text-xs sm:text-sm"
+          >
+            <Calendar size={15} />
+            Book this cab
+          </button>
         </div>
       </div>
     </div>

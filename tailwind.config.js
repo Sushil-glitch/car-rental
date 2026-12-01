@@ -6,51 +6,35 @@ export default {
     extend: {
       colors: {
         primary: {
-          DEFAULT: 'var(--color-primary, #0F4C81)',
-          hover: 'var(--color-primary-hover, #0B3A63)',
+          DEFAULT: '#FFC400',
+          hover: '#E5B000',
         },
-        secondary: '#1AA6B7',
-        accent: '#F4A261',
-        success: '#2ECC71',
-        danger: '#E63946',
-        bgLight: '#F8FAFC',
+        secondary: '#111214',
+        accent: '#FFC400',
+        success: '#1E8E3E',
+        danger: '#D93025',
+        bgLight: '#FAF8F2',
         cardBg: '#FFFFFF',
-        darkText: '#1F2937',
+        darkText: '#111214',
         gray: {
-          DEFAULT: '#6B7280',
+          DEFAULT: '#5F6368',
         },
-        borderClr: '#E5E7EB',
-        footerBg: '#0D1B2A',
+        borderClr: '#E6E2D6',
+        footerBg: '#111214',
       },
       fontFamily: {
-        sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-      },
-      backgroundImage: {
-        'brand-gradient': 'linear-gradient(135deg, var(--color-primary, #0F4C81), #1AA6B7)',
-        'brand-gradient-soft': 'linear-gradient(135deg, var(--color-primary, #0F4C81), rgba(26,166,183,0.85))',
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        heading: ['Sora', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        soft: '0 10px 30px -12px rgba(15, 76, 129, 0.18)',
-        card: '0 4px 20px rgba(15, 23, 42, 0.06)',
-        lift: '0 20px 40px -15px rgba(15, 76, 129, 0.35)',
+        soft: '0 10px 30px -12px rgba(17, 18, 20, 0.14)',
+        card: '0 4px 20px rgba(17, 18, 20, 0.06)',
+        lift: '0 20px 40px -15px rgba(17, 18, 20, 0.22)',
       },
       borderRadius: {
-        xl2: '1.25rem',
-      },
-      keyframes: {
-        marquee: {
-          '0%': { transform: 'translateX(0)' },
-          '100%': { transform: 'translateX(-50%)' },
-        },
-        dash: {
-          to: { strokeDashoffset: '-1000' },
-        },
-      },
-      animation: {
-        marquee: 'marquee 28s linear infinite',
-        dash: 'dash 40s linear infinite',
+        xl2: '1rem',
       },
     },
   },
   plugins: [],
-}
+};

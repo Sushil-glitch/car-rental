@@ -1,121 +1,99 @@
-import { motion } from 'framer-motion';
-import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay, EffectFade } from 'swiper/modules';
+import { motion, useReducedMotion } from 'framer-motion';
 import { Phone } from 'lucide-react';
-import 'swiper/css';
-import 'swiper/css/effect-fade';
+import { FaWhatsapp } from 'react-icons/fa';
+import QuickBookingForm from './QuickBookingForm';
 
-import { heroSlides } from '../../data/hero';
-import { useData } from '../../context/DataContext';
-import useCountUp from '../../hooks/useCountUp';
+const HERO_IMG_BASE = 'https://images.unsplash.com/photo-1630717285906-29364ffacea0?auto=format&fit=crop&q=75';
 
-function Stat({ stat }) {
-  const [ref, value] = useCountUp(stat.value);
-  return (
-    <div ref={ref} className="text-center">
-      <p className="text-2xl sm:text-3xl font-bold text-white">
-        {value}
-        {stat.suffix}
-      </p>
-      <p className="text-[11px] sm:text-xs uppercase tracking-wider text-white/70 mt-1">{stat.label}</p>
-    </div>
-  );
-}
+export default function Hero({ selectedCab }) {
+  const prefersReduced = useReducedMotion();
 
-export default function Hero() {
-  const { businessInfo } = useData();
+  const fadeProps = prefersReduced
+    ? {}
+    : {
+        initial: { opacity: 0, y: 18 },
+        animate: { opacity: 1, y: 0 },
+        transition: { duration: 0.5, ease: 'easeOut' },
+      };
 
   return (
-    <section className="relative min-h-[560px] h-[88vh] sm:h-[92vh] sm:min-h-[620px] w-full overflow-hidden">
-      <Swiper
-        modules={[Autoplay, EffectFade]}
-        effect="fade"
-        autoplay={{ delay: 5000, disableOnInteraction: false }}
-        loop
-        className="absolute inset-0 h-full w-full"
-      >
-        {heroSlides.map((slide) => (
-          <SwiperSlide key={slide.id}>
-            <div
-              className="h-full w-full bg-cover bg-center"
-              style={{ backgroundImage: `url(${slide.image})` }}
-              role="img"
-              aria-label={slide.heading}
-            />
-          </SwiperSlide>
-        ))}
-      </Swiper>
+    <section
+      id="top"
+      className="relative bg-[#111214] lg:min-h-[90vh] flex items-center pt-24 pb-16 sm:pt-28 sm:pb-20 lg:py-28"
+    >
+      {/* Background Taxi Photo */}
+      <img
+        src={`${HERO_IMG_BASE}&w=1920`}
+        srcSet={`${HERO_IMG_BASE}&w=768 768w, ${HERO_IMG_BASE}&w=1280 1280w, ${HERO_IMG_BASE}&w=1920 1920w`}
+        sizes="100vw"
+        alt="Yellow taxi cab waiting in Bengaluru"
+        loading="eager"
+        fetchPriority="high"
+        className="absolute inset-0 h-full w-full object-cover object-center"
+      />
 
-      {/* Dark overlay + brand gradient wash */}
-      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/50 to-slate-900/30" />
-      <div className="absolute inset-0 bg-brand-gradient-soft mix-blend-multiply opacity-40" />
+      {/* Mobile flat 0.80 overlay; Desktop left-to-right gradient 0.92 -> 0.45 */}
+      <div
+        className="absolute inset-0 bg-[#111214]/80 lg:bg-[linear-gradient(90deg,rgba(17,18,20,0.92)_0%,rgba(17,18,20,0.45)_100%)]"
+        aria-hidden="true"
+      />
 
-      {/* Signature route-line motif */}
-      <svg className="absolute inset-0 h-full w-full opacity-25" preserveAspectRatio="none" aria-hidden="true">
-        <line
-          x1="0"
-          y1="70%"
-          x2="100%"
-          y2="55%"
-          stroke="#F4A261"
-          strokeWidth="2"
-          strokeDasharray="14 14"
-          className="animate-dash"
-        />
-      </svg>
+      <div className="container-app relative z-10 w-full">
+        <motion.div
+          {...fadeProps}
+          className="grid grid-cols-1 lg:grid-cols-[55fr_45fr] gap-8 lg:gap-10 items-center"
+        >
+          {/* 1. Headline & Subline (Top on mobile, Left-top on desktop) */}
+          <div className="lg:col-start-1 lg:self-end">
+            <p className="font-['Poppins',sans-serif] text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-[#FFC400] mb-3">
+              SINCE 2000 · BENGALURU
+            </p>
 
-      <div className="relative z-10 flex h-full items-center pt-20 sm:pt-24 pb-20 sm:pb-24">
-        <div className="container-app">
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="eyebrow text-white/90 mb-3 sm:mb-4 text-xs sm:text-sm"
-          >
-            Trusted since {businessInfo.foundedYear} · {businessInfo.address.split(',').slice(-2).join(',').trim()}
-          </motion.p>
+            <h1 className="font-['Poppins',sans-serif] font-bold text-[36px] sm:text-5xl lg:text-[64px] leading-[1.1] tracking-tight text-white">
+              Your Bengaluru taxi, <span className="text-[#FFC400]">on time.</span>
+            </h1>
 
-          <motion.h1
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="max-w-2xl text-3xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white"
-          >
-            Reliable Taxi &amp; Travel Services
-          </motion.h1>
+            <p className="mt-4 max-w-xl font-['Poppins',sans-serif] text-base sm:text-lg text-[#E5E7EB] leading-relaxed">
+              Airport drops, city rides and outstation trips with verified drivers and clear fares.
+            </p>
+          </div>
 
-          <motion.p
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.22 }}
-            className="mt-3 sm:mt-5 max-w-xl text-sm sm:text-lg text-white/85 leading-relaxed"
-          >
-            {businessInfo.tagline}
-          </motion.p>
+          {/* 2. Booking Card (Middle on mobile, Right column spanning both rows on desktop) */}
+          <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:pr-4 xl:pr-0">
+            <QuickBookingForm selectedCab={selectedCab} />
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.34 }}
-            className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3 sm:gap-4"
-          >
-            <a href={`tel:${businessInfo.phone.replace(/\s/g, '')}`} className="btn-accent text-xs sm:text-sm py-2.5 sm:py-3 px-5 sm:px-6">
-              <Phone size={16} className="sm:w-4 sm:h-4" />
-              Call Now
-            </a>
-          </motion.div>
+          {/* 3. Buttons & Trust Points (Below booking card on mobile, Left-bottom on desktop) */}
+          <div className="lg:col-start-1 lg:self-start space-y-6">
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href="tel:+919000000001"
+                className="min-h-[48px] inline-flex items-center justify-center gap-2 rounded-xl bg-[#FFC400] hover:bg-[#E5B000] text-[#111214] font-bold text-sm sm:text-base px-6 py-3 shadow-sm transition-colors focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[#111214]"
+              >
+                <Phone size={18} />
+                Call +91 90000 00001
+              </a>
 
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.46 }}
-            className="mt-8 sm:mt-12 grid max-w-lg grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 border-t border-white/15 pt-6 sm:pt-8"
-          >
-            {businessInfo.stats.map((stat) => (
-              <Stat key={stat.id} stat={stat} />
-            ))}
-          </motion.div>
-        </div>
+              <a
+                href="https://wa.me/919000000001"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-[48px] inline-flex items-center justify-center gap-2 rounded-xl border-2 border-white/80 bg-[#111214]/40 hover:bg-white hover:text-[#111214] text-white font-semibold text-sm sm:text-base px-6 py-3 transition-colors focus:outline-none focus:ring-2 focus:ring-[#FFC400]"
+              >
+                <FaWhatsapp size={18} />
+                WhatsApp us
+              </a>
+            </div>
+
+            <p className="font-['Poppins',sans-serif] text-xs sm:text-sm font-medium text-[#E5E7EB] flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span>Verified drivers</span>
+              <span aria-hidden="true" className="text-[#FFC400]">·</span>
+              <span>24×7 airport pickups</span>
+              <span aria-hidden="true" className="text-[#FFC400]">·</span>
+              <span>50,000+ passengers</span>
+            </p>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

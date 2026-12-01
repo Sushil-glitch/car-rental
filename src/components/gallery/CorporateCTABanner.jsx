@@ -1,68 +1,68 @@
-import { Link } from 'react-router-dom';
-import { Building2, Calendar, ShieldCheck, Phone, ArrowRight } from 'lucide-react';
+import { Building2, Briefcase, FileSpreadsheet, Phone, Users } from 'lucide-react';
+import Section from '../common/Section';
+import FadeIn from '../common/FadeIn';
 import { useData } from '../../context/DataContext';
+import { siteImages } from '../../data/hero';
+
+const corporateFeatures = [
+  { icon: Users, label: 'Employee transport' },
+  { icon: Briefcase, label: 'Client pickups' },
+  { icon: Building2, label: 'Monthly contracts' },
+  { icon: FileSpreadsheet, label: 'Consolidated billing' },
+];
 
 export default function CorporateCTABanner() {
   const { businessInfo } = useData();
 
   return (
-    <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-r from-slate-900 via-primary-dark to-slate-900 text-white p-5 sm:p-8 lg:p-10 shadow-2xl mb-8 sm:mb-12 border border-white/10">
-      {/* Decorative background glow */}
-      <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-primary/20 blur-3xl pointer-events-none" />
-      <div className="absolute -left-20 -bottom-20 h-64 w-64 rounded-full bg-secondary/20 blur-3xl pointer-events-none" />
-
-      <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 sm:gap-8">
-        <div className="max-w-2xl space-y-3 sm:space-y-4">
-          <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold tracking-wide text-secondary backdrop-blur-md border border-white/10">
-            <Building2 size={14} />
-            <span>Corporate & Business Solutions</span>
-          </div>
-
-          <h2 className="text-xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">
-            Need Corporate Taxi Services or Regular Travel Plans?
-          </h2>
-
-          <p className="text-xs sm:text-base text-slate-300 leading-relaxed">
-            We offer tailored <strong className="text-white">Daily, Weekly, and Monthly</strong> cab packages for businesses, employee commutes, executive travel, and family outstation trips with dedicated chauffeurs.
-          </p>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 pt-2">
-            <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
-              <Building2 size={16} className="text-secondary shrink-0" />
-              <span>Corporate Travel &amp; VIP Chauffeurs</span>
+    <Section
+      id="corporate"
+      className="bg-white dark:bg-[#16181C] scroll-mt-20"
+      eyebrow="Corporate Travel"
+      title="Reliable cab partner for your business"
+      subtitle="Dedicated vehicles, uniformed chauffeurs and monthly consolidated billing for Bengaluru teams."
+    >
+      <FadeIn>
+        <div className="card overflow-hidden grid grid-cols-1 lg:grid-cols-12 bg-[#111214] text-white border-0 shadow-lift">
+          <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-center">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-7">
+              {corporateFeatures.map(({ icon: Icon, label }) => (
+                <div
+                  key={label}
+                  className="flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-3.5 text-sm font-medium text-slate-100"
+                >
+                  <Icon size={18} className="text-primary shrink-0" />
+                  <span>{label}</span>
+                </div>
+              ))}
             </div>
-            <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
-              <Calendar size={16} className="text-secondary shrink-0" />
-              <span>Flexible Daily, Weekly &amp; Monthly Plans</span>
-            </div>
-            <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
-              <ShieldCheck size={16} className="text-secondary shrink-0" />
-              <span>Sanitized &amp; Verified Taxis</span>
-            </div>
-            <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 bg-white/5 p-2.5 rounded-xl border border-white/5">
-              <Phone size={16} className="text-secondary shrink-0" />
-              <span>24/7 Priority Corporate Dispatch</span>
+
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={`tel:${businessInfo.phone.replace(/\s/g, '')}`}
+                className="btn-primary text-xs sm:text-sm"
+              >
+                <Phone size={16} />
+                Call {businessInfo.phone}
+              </a>
+              <a href="#book-form" className="btn-outline text-xs sm:text-sm">
+                Request Corporate Quote
+              </a>
             </div>
           </div>
-        </div>
 
-        <div className="flex flex-col sm:flex-row lg:flex-col gap-3 w-full sm:w-auto shrink-0">
-          <Link
-            to="/contact"
-            className="btn-accent text-center !py-3 !px-5 sm:!px-6 text-xs sm:text-sm font-semibold shadow-lg hover:shadow-secondary/25 transition-all flex items-center justify-center gap-2"
-          >
-            <span>Book Corporate Cab Package</span>
-            <ArrowRight size={16} />
-          </Link>
-          <a
-            href={`tel:${businessInfo.phone.replace(/\s/g, '')}`}
-            className="btn-ghost !border-white/20 text-white hover:bg-white/10 text-center !py-3 !px-5 sm:!px-6 text-xs sm:text-sm font-semibold flex items-center justify-center gap-2"
-          >
-            <Phone size={16} />
-            <span>Call Corporate Desk</span>
-          </a>
+          <div className="lg:col-span-5 relative min-h-[240px] bg-[#111214]">
+            <img
+              src={siteImages.corporate.src}
+              srcSet={siteImages.corporate.srcSet}
+              sizes="(max-width: 1024px) 100vw, 40vw"
+              alt={siteImages.corporate.alt}
+              loading="lazy"
+              className="h-full w-full object-cover"
+            />
+          </div>
         </div>
-      </div>
-    </div>
+      </FadeIn>
+    </Section>
   );
 }

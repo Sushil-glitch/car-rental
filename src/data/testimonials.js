@@ -2,16 +2,16 @@ const testimonials = [
   {
     id: 'tst-001',
     name: 'Aditya Rao',
-    photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&h=300&auto=format&fit=crop&crop=faces',
+    initials: 'AR',
     rating: 5,
-    tripType: 'Airport Transfer',
+    tripType: 'Airport Taxi',
     review:
-      'Driver arrived 15 minutes early and tracked my delayed flight automatically. Smooth, professional, and the car was spotless.',
+      'Driver arrived 15 minutes early and tracked my delayed flight automatically. Smooth, professional, and the cab was spotless.',
   },
   {
     id: 'tst-002',
     name: 'Priya Nair',
-    photo: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=300&h=300&auto=format&fit=crop&crop=faces',
+    initials: 'PN',
     rating: 5,
     tripType: 'Outstation — Coorg',
     review:
@@ -20,16 +20,16 @@ const testimonials = [
   {
     id: 'tst-003',
     name: 'Suresh Kumar',
-    photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=300&h=300&auto=format&fit=crop&crop=faces',
+    initials: 'SK',
     rating: 4,
     tripType: 'Wedding Car',
     review:
-      'Decorated the car beautifully for my sister\'s wedding, right on schedule. Would book again for family functions.',
+      "Decorated the car beautifully for my sister's wedding, right on schedule. Would book again for family functions.",
   },
   {
     id: 'tst-004',
     name: 'Meera Iyer',
-    photo: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&h=300&auto=format&fit=crop&crop=faces',
+    initials: 'MI',
     rating: 5,
     tripType: 'Corporate Travel',
     review:
@@ -38,16 +38,16 @@ const testimonials = [
   {
     id: 'tst-005',
     name: 'Karthik Shetty',
-    photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&h=300&auto=format&fit=crop&crop=faces',
+    initials: 'KS',
     rating: 5,
     tripType: 'Local Cab',
     review:
-      'Needed a car for a full day of shopping across the city. Fair pricing, no hidden charges at drop-off.',
+      'Needed a cab for a full day of shopping across the city. Fair pricing, no hidden charges at drop-off.',
   },
   {
     id: 'tst-006',
     name: 'Divya Menon',
-    photo: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=300&h=300&auto=format&fit=crop&crop=faces',
+    initials: 'DM',
     rating: 4,
     tripType: 'Outstation — Ooty',
     review:

@@ -24,7 +24,7 @@ export default function FAQAccordion({ items }) {
                 animate={{ rotate: isOpen ? 180 : 0 }}
                 transition={{ duration: 0.25 }}
                 className={`shrink-0 flex h-8 w-8 items-center justify-center rounded-full ${
-                  isOpen ? 'bg-primary text-white' : 'bg-bgLight dark:bg-slate-700 text-gray'
+                  isOpen ? 'bg-primary text-darkText' : 'bg-bgLight dark:bg-slate-800 text-gray'
                 }`}
               >
                 <ChevronDown size={16} />
